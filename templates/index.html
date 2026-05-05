@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesquisa: Python e POO</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f2f5;
+            color: #1c1e21;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: #fff;
+            padding: 2.5rem 1rem;
+            text-align: center;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.2rem;
+        }
+
+        main {
+            padding: 20px;
+            max-width: 900px;
+            margin: 30px auto;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        section {
+            margin-bottom: 30px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #e5e5e5;
+        }
+
+        section:last-of-type {
+            border-bottom: none;
+        }
+
+        h2 {
+            color: #1e3c72;
+            border-left: 5px solid #2a5298;
+            padding-left: 15px;
+            margin-top: 0;
+        }
+
+        h3 {
+            color: #2a5298;
+            margin-top: 20px;
+        }
+
+        p {
+            margin: 15px 0;
+            text-align: justify;
+        }
+
+        ul, ol {
+            padding-left: 25px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        strong {
+            color: #1e3c72;
+        }
+
+        .backend-demo {
+            background-color: #f8f9fa;
+            padding: 25px;
+            border-radius: 8px;
+            border: 1px dashed #2a5298;
+            text-align: center;
+        }
+
+        button {
+            background-color: #2a5298;
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+        }
+
+        button:hover {
+            background-color: #1e3c72;
+            transform: translateY(-2px);
+        }
+
+        button:active {
+            transform: translateY(0);
+        }
+
+        #backendResponse {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #fff;
+            border-radius: 4px;
+            border-left: 5px solid #2a5298;
+            min-height: 60px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        .success-msg { color: #28a745; font-weight: bold; }
+        .error-msg { color: #dc3545; }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background-color: #1c1e21;
+            color: #adb5bd;
+            margin-top: 50px;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 1.5rem;
+            }
+            main {
+                margin: 10px;
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Pesquisa: Python & Programação Orientada a Objetos</h1>
+    </header>
+    <main>
+        <section>
+            <h2>1. O que é Python?</h2>
+            <p>Python é uma linguagem de programação de <strong>alto nível</strong>, interpretada, de script, imperativa, orientada a objetos, funcional, de tipagem dinâmica e forte. Foi lançada por Guido van Rossum em 1991. Atualmente, possui um modelo de desenvolvimento comunitário, aberto e gerenciado pela organização sem fins lucrativos <strong>Python Software Foundation</strong>.</p>
+
+            <h2>2. Para que serve o Python?</h2>
+            <p>Python é uma linguagem extremamente versátil e é utilizada em diversas áreas estratégicas:</p>
+            <ul>
+                <li><strong>Ciência de Dados e Machine Learning:</strong> É a linguagem líder para análise de dados e inteligência artificial.</li>
+                <li><strong>Desenvolvimento Web:</strong> Frameworks como Flask e Django permitem criar aplicações robustas.</li>
+                <li><strong>Automação e Scripting:</strong> Ideal para automatizar tarefas repetitivas e aumentar a eficiência.</li>
+                <li><strong>Desenvolvimento de Software:</strong> Amplamente usada em aplicações desktop e sistemas corporativos.</li>
+                <li><strong>Finanças:</strong> Essencial para análise quantitativa e algoritmos de negociação de alta frequência.</li>
+            </ul>
+
+            <h2>3. Vantagens Profissionais</h2>
+            <ul>
+                <li><strong>Sintaxe Simples:</strong> Código limpo que facilita a manutenção e reduz erros.</li>
+                <li><strong>Ecossistema Rico:</strong> Milhares de bibliotecas prontas para acelerar o desenvolvimento.</li>
+                <li><strong>Alta Empregabilidade:</strong> Uma das linguagens mais requisitadas por empresas de tecnologia no mundo.</li>
+                <li><strong>Produtividade:</strong> Escreva menos código e entregue resultados mais rápidos.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>4. Programação Orientada a Objetos (POO)</h2>
+            <h3>Conceito</h3>
+            <p>A <strong>Programação Orientada a Objetos (POO)</strong> é um paradigma que organiza o código em torno de "objetos" em vez de funções e lógica. Ela aproxima a programação da realidade, tratando elementos como entidades independentes que possuem características (atributos) e ações (métodos).</p>
+
+            <h3>Os Quatro Pilares da POO</h3>
+            <ol>
+                <li><strong>Abstração:</strong> Focar apenas nos detalhes necessários para o problema em questão.</li>
+                <li><strong>Encapsulamento:</strong> Proteção de dados, escondendo a complexidade interna.</li>
+                <li><strong>Herança:</strong> Reutilização de código permitindo que classes herdem propriedades de outras.</li>
+                <li><strong>Polimorfismo:</strong> Capacidade de objetos diferentes serem tratados de forma uniforme.</li>
+            </ol>
+
+            <h2>5. Por que usar POO?</h2>
+            <p>A utilização da POO traz benefícios fundamentais para o desenvolvimento moderno:</p>
+            <ul>
+                <li><strong>Modularidade:</strong> O código é dividido em partes independentes, facilitando o entendimento.</li>
+                <li><strong>Manutenção:</strong> Corrigir bugs em um objeto não afeta o restante do sistema.</li>
+                <li><strong>Reutilização:</strong> Classes podem ser aproveitadas em múltiplos projetos, economizando tempo.</li>
+                <li><strong>Escalabilidade:</strong> Facilita a expansão de sistemas complexos sem perder o controle do código.</li>
+            </ul>
+        </section>
+
+        <section class="backend-demo">
+            <h2>Demonstração: Comunicação com Back End</h2>
+            <p>O botão abaixo faz uma requisição para o script Python (Flask) e exibe a resposta em tempo real.</p>
+            <button id="fetchDataBtn">Chamar API Python</button>
+            <div id="backendResponse">
+                <p style="color: #6c757d; font-style: italic;">Aguardando interação...</p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 - Atividade de Pesquisa sobre Hospedagem com HTML e Python</p>
+    </footer>
+
+    <script>
+        document.getElementById('fetchDataBtn').addEventListener('click', function() {
+            const responseDiv = document.getElementById('backendResponse');
+            responseDiv.innerHTML = '<p>Conectando ao servidor Flask...</p>';
+            
+            // Tenta buscar da API relativa (funciona quando hospedado ou rodando o Flask localmente)
+            fetch('/api/data')
+                .then(response => {
+                    if (!response.ok) throw new Error('Servidor não respondeu corretamente.');
+                    return response.json();
+                })
+                .then(data => {
+                    responseDiv.innerHTML = `
+                        <p class="success-msg">✓ Comunicação estabelecida com sucesso!</p>
+                        <p style="margin: 5px 0;"><strong>Mensagem do Python:</strong> ${data.message}</p>
+                        <p style="margin: 5px 0;"><strong>Dados processados:</strong> ${data.items.join(' • ')}</p>
+                    `;
+                })
+                .catch(error => {
+                    console.warn('Erro na requisição real:', error.message);
+                    // Fallback para demonstração caso o usuário abra o arquivo HTML puro sem o Flask rodando
+                    responseDiv.innerHTML = `
+                        <p class="error-msg">⚠ Não foi possível conectar ao Flask real (Servidor Offline).</p>
+                        <p><em>Simulando resposta para demonstração local:</em></p>
+                        <p><strong>Mensagem:</strong> Olá! (Simulado)</p>
+                        <p><strong>Dica:</strong> Para funcionar de verdade, você precisa rodar o arquivo 'app.py' ou hospedar no Render.</p>
+                    `;
+                });
+        });
+    </script>
+</body>
+</html>
